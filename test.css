@@ -1,0 +1,38 @@
+:root{
+    --primary:rgb(250, 197, 40);
+    --secondary: rgb(55, 45, 245);
+}
+
+input[type="email"]{
+    border: 2px solid red;
+}
+
+button[data-role="primary"]{
+    border: 2px solid;
+}
+
+article[data-status="error"]{
+    color: red;
+}
+
+table tbody tr:nth-child(odd){
+    background-color: var(--primary);
+}
+
+table tbody tr:nth-child(even){
+    background-color: var(--secondary);
+}
+
+li:nth-child(2n){
+    background-color: antiquewhite;
+}
+
+.btn:hover{
+    background-color: #0056b3;
+    cursor: pointer;
+    color: aliceblue;
+}
+
+article>h2~p::first-letter{
+    font-size: 2rem;
+}
